@@ -1,0 +1,7 @@
+{
+  "name": "FlashType Studio",
+  "description": "A spectacular text animation tool for video creators. Generate visual effects like Matrix rain, Cyberpunk Glitch, and Particle dust for screen recording and video production.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

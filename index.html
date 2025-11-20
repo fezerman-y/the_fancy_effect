@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlashType Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              fun: {
+                yellow: '#FFD700', // Gold
+                pink: '#FF69B4',   // HotPink
+                blue: '#4FC3F7',   // LightBlue
+                green: '#69F0AE',  // LightGreen
+                purple: '#D500F9', // PurpleAccent
+                red: '#FF1744',    // RedAccent
+                dark: '#1a1a1a',
+              }
+            },
+            fontFamily: {
+               comic: ['"Bangers"', 'system-ui'],
+               cute: ['"Fredoka One"', 'system-ui'],
+            },
+            animation: {
+              'glitch-1': 'glitch-1 2.5s infinite linear alternate-reverse',
+              'glitch-2': 'glitch-2 2.5s infinite linear alternate-reverse',
+              'bounce-slow': 'bounce 3s infinite',
+              'wiggle': 'wiggle 2s ease-in-out infinite',
+              'float': 'float 3s ease-in-out infinite',
+            },
+            keyframes: {
+              wiggle: {
+                '0%, 100%': { transform: 'rotate(-2deg)' },
+                '50%': { transform: 'rotate(2deg)' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-5px)' },
+              },
+              'glitch-1': {
+                '0%': { clipPath: 'inset(20% 0 80% 0)' },
+                '20%': { clipPath: 'inset(60% 0 10% 0)' },
+                '40%': { clipPath: 'inset(40% 0 50% 0)' },
+                '60%': { clipPath: 'inset(80% 0 5% 0)' },
+                '80%': { clipPath: 'inset(10% 0 70% 0)' },
+                '100%': { clipPath: 'inset(30% 0 20% 0)' },
+              },
+              'glitch-2': {
+                '0%': { clipPath: 'inset(10% 0 60% 0)' },
+                '20%': { clipPath: 'inset(30% 0 20% 0)' },
+                '40%': { clipPath: 'inset(70% 0 10% 0)' },
+                '60%': { clipPath: 'inset(20% 0 50% 0)' },
+                '80%': { clipPath: 'inset(60% 0 20% 0)' },
+                '100%': { clipPath: 'inset(5% 0 80% 0)' },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Standard & Tech */
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700;900&family=Audiowide&display=swap');
+      /* Funny & Comic */
+      @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka+One&family=Luckiest+Guy&family=Carter+One&family=Creepster&display=swap');
+      /* Artistic & Display */
+      @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Pacifico&family=Abril+Fatface&family=Permanent+Marker&family=Rye&family=Special+Elite&display=swap');
+      /* Retro & Cinematic */
+      @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Cinzel:wght@700&family=Righteous&family=Monoton&family=Rubik+Glitch&display=swap');
+      
+      body {
+        background-color: #030712;
+        color: white;
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #FFF176; 
+        border-left: 2px solid black;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #FF69B4; 
+        border: 2px solid black;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #FF1744; 
+      }
+      
+      @keyframes bg-scroll {
+        0% { background-position: 0 0; }
+        100% { background-position: 40px 40px; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
